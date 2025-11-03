@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.holzatelier-seyrling.at/sitemap.xml
+
+# Crawl-delay für bessere Server-Performance
+Crawl-delay: 1
+
+# Disallow administrative paths (falls vorhanden)
+Disallow: /admin/
+Disallow: /_nuxt/
+Disallow: /.well-known/
