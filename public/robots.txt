@@ -11,3 +11,13 @@ Crawl-delay: 1
 Disallow: /admin/
 Disallow: /_nuxt/
 Disallow: /.well-known/
+
+# Explicit allowances for AI search bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Gemini
+Allow: /

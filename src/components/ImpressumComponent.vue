@@ -5,7 +5,7 @@
 		style="padding-top: 100px !important"
 	>
 		<div class="container">
-			<button class="btn btn-dark m-3" @click="goBack">←</button>
+			<button class="btn btn-dark m-3" @click="goBack" aria-label="Zurück zur Startseite">←</button>
 
 			<h4>Impressum</h4>
 			<p>
@@ -35,7 +35,7 @@
 
 			<p>
 				<b>Anwendbare Rechtsvorschriften:</b>
-				<a href="https://www.ris.bka.gv.at" target="_blank"
+				<a href="https://www.ris.bka.gv.at" target="_blank" rel="noopener noreferrer"
 					>www.ris.bka.gv.at</a
 				>
 				<br />
@@ -49,7 +49,7 @@
 				über entgeltliche Online-Käufe von Waren oder Dienstleistungen
 				im Rahmen der Online-Streitbeilegung (nach OS, AStG) beizulegen.
 				Die Europäische Kommission stellt hierfür eine Plattform bereit:
-				<a href="https://ec.europa.eu/consumers/odr" target="_blank">
+				<a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">
 					https://ec.europa.eu/consumers/odr
 				</a>
 			</p>

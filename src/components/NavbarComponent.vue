@@ -4,10 +4,10 @@
 		id="mainNav"
 	>
 		<div class="container">
-			<a class="navbar-brand" href="#hero">
+			<a class="navbar-brand" href="#hero" aria-label="Holz Atelier Seyrling - Zur Startseite">
 				<img
 					src="/logo/vector/stuhl.svg"
-					alt="Holz Atelier Seyrling"
+					alt="Holz Atelier Seyrling Logo"
 					class="logo-svg img-fluid p-2"
 				/>
 			</a>
@@ -20,7 +20,7 @@
 				data-bs-target="#navbarNav"
 				aria-controls="navbarNav"
 				aria-expanded="false"
-				aria-label="Ausklappen"
+				aria-label="Navigation ausklappen"
 			>
 				<span class="navbar-toggler-icon"></span>
 			</button>

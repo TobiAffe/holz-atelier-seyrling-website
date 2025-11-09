@@ -16,3 +16,21 @@ html {
 	scroll-behavior: smooth;
 	scroll-padding-top: 100px; /* Höhe der Navbar */
 }
+
+/* Accessibility: Focus styles for keyboard navigation */
+*:focus-visible {
+	outline: 2px solid #000000;
+	outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible {
+	outline: 2px solid #000000;
+	outline-offset: 2px;
+}
+
+/* Ensure sufficient color contrast */
+.text-secondary {
+	color: #6c757d !important;
+}

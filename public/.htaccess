@@ -1,22 +1,17 @@
-RewriteEngine On
-
-# HTTPS Redirect (World4You specific)
-RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-# Handle Vue Router (History Mode)
-# Don't rewrite files and directories
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-
-# Don't rewrite asset files (images, css, js)
-RewriteCond %{REQUEST_URI} !\.(css|js|png|jpg|jpeg|gif|ico|svg|webp|woff|woff2|ttf|eot|pdf)$ [NC]
-
-# Don't rewrite API calls (if you have any)
-RewriteCond %{REQUEST_URI} !^/api/ [NC]
-
-# Rewrite everything else to index.html for Vue Router
-RewriteRule . /index.html [L]
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # HTTPS Redirect (World4You specific)
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  
+  # Handle Vue Router (History Mode) - SPA fallback
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
 
 # Security Headers (optional but recommended)
 <IfModule mod_headers.c>

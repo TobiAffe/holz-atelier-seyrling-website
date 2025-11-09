@@ -1,4 +1,5 @@
 <template>
+	<main>
 	<section
 		id="hero"
 		class="bg-light py-2"
@@ -17,6 +18,8 @@
 								<img
 									class="img-fluid rounded-4 hero-image"
 									src="/projects/steffi-kueche1.jpeg"
+									alt="Maßgefertigte moderne Küche mit Holzfronten vom Holzatelier Seyrling"
+									fetchpriority="high"
 								/>
 							</div>
 						</div>
@@ -29,6 +32,7 @@
 								<img
 									class="img-fluid rounded-4 hero-image"
 									src="/projects/steffi-kakoecke1.jpeg"
+									alt="Gemütliche Kaffeeecke mit maßgefertigten Holzmöbeln"
 								/>
 							</div>
 						</div>
@@ -41,6 +45,7 @@
 								<img
 									class="img-fluid rounded-4 hero-image"
 									src="/projects/stauraum1.jpeg"
+									alt="Clevere Stauraumlösung aus Holz - Tischlerei Seyrling"
 								/>
 							</div>
 						</div>
@@ -53,6 +58,7 @@
 								<img
 									class="img-fluid rounded-4 hero-image"
 									src="/projects/agentur1.jpeg"
+									alt="Professioneller Innenausbau für Agentur - Holzarbeiten vom Tischler"
 								/>
 							</div>
 						</div>
@@ -72,6 +78,7 @@
 			</div>
 		</div>
 	</section>
+	</main>
 </template>
 
 <script>

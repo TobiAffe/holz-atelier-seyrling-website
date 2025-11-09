@@ -19,7 +19,9 @@
 					<div class="mb-3 mb-lg-3">
 						<img
 							:src="projectStore.selectedImage"
+							:alt="projectStore.selectedName + ' - Detailansicht'"
 							class="img-fluid rounded-4 main-image"
+							loading="lazy"
 						/>
 					</div>
 
@@ -32,7 +34,14 @@
 							:key="i"
 							:src="image"
 							@click="projectStore.setSelectedImage(image)"
+							@keydown.enter="projectStore.setSelectedImage(image)"
+							@keydown.space.prevent="projectStore.setSelectedImage(image)"
 							class="thumb-image"
+							:alt="projectStore.selectedName + ' - Bild ' + (i + 1)"
+							tabindex="0"
+							role="button"
+							:aria-label="'Bild ' + (i + 1) + ' von ' + projectStore.selectedName + ' anzeigen'"
+							loading="lazy"
 						/>
 					</div>
 				</div>
@@ -54,16 +63,22 @@
 					:key="project.name"
 					class="col-md-6 col-xl-4"
 					@click="projectStore.selectProject(project)"
+					@keydown.enter="projectStore.selectProject(project)"
+					@keydown.space.prevent="projectStore.selectProject(project)"
 					style="cursor: pointer"
 					data-aos="fade-up"
+					tabindex="0"
+					:aria-label="'Projekt ansehen: ' + project.name"
+					role="button"
 				>
 					<div
 						class="project-item position-relative overflow-hidden rounded-4"
 					>
 						<img
 							:src="project.images[0]"
-							:alt="project.name"
+							:alt="'Projekt: ' + project.name + ' - Tischlerei Holzatelier Seyrling'"
 							class="img-fluid w-100 project-image"
+							loading="lazy"
 						/>
 						<div
 							class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-end"
@@ -81,7 +96,7 @@
 								<h5 class="mb-0">
 									{{ project.name }}
 								</h5>
-								<div class="project-click-hint me-2">
+								<div class="project-click-hint me-2" aria-hidden="true">
 									<i class="bi bi-arrow-right"></i>
 								</div>
 							</div>

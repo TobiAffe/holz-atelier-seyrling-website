@@ -6,7 +6,7 @@
 					<a
 						href="/"
 						class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
-						aria-label="Bootstrap"
+						aria-label="Zur Startseite"
 					>
 						<svg
 							class="bi"
@@ -29,6 +29,7 @@
 							<a
 								href="/AGB.pdf"
 								class="nav-link px-2 text-body-secondary"
+								aria-label="Allgemeine Geschäftsbedingungen ansehen"
 								>AGB</a
 							>
 						</li>
@@ -36,6 +37,7 @@
 							<a
 								href="/impressum"
 								class="nav-link px-2 text-body-secondary"
+								aria-label="Impressum und rechtliche Informationen"
 								>Impressum</a
 							>
 						</li>
